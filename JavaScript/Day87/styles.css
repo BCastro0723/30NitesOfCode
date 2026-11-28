@@ -1,0 +1,16 @@
+/* This is a single-line comment 💬 */
+* {
+    background-color: rgb(100, 100, 100);
+}
+
+/* 
+    This is a
+    multi-line
+    comment! 💬💬💬
+*/
+
+h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
