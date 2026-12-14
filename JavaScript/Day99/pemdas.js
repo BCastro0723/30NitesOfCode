@@ -4,5 +4,5 @@
 
 let steak = 15.99;
 let soda = 3.49;
-let tip = (steak + soda) * 0.2;
+let tip = (steak + soda) * 0.2; // W/O (), calculation is wrong
 console.log(tip);

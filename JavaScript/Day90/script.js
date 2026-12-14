@@ -5,7 +5,7 @@ const age = 22;
 console.log(myName);
 console.log(age);
 /*
-    We can use the assignment operator (=) NINETYONE
+    We can use the assignment operator (=)
     to assign our variable name/label to the
     left the value we want on the rightNINETYin
 */
