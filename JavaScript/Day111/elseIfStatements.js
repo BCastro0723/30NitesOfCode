@@ -1,6 +1,6 @@
 // Else-if statements allow for conditions to be tested
 // in a sequence before executing a certain block of code
-let finalGrade = 51;
+let finalGrade = 91;
 if (finalGrade == 100) {
     console.log("PERFECT! 🎉");
 } else if (finalGrade > 90) {
